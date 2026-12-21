@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>ProjectSync Autofill</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="brand">
+        <span class="badge">PS</span>
+        <span class="brand-name">ProjectSync</span>
+      </div>
+      <button id="logout-btn" class="link-btn hidden" type="button">Sign out</button>
+    </header>
+
+    <main id="login-view" class="section">
+      <label class="label">Dashboard API URL</label>
+      <input id="api-base-input" type="url" placeholder="http://localhost:3000" />
+      <label class="label">Email</label>
+      <input id="email-input" type="email" placeholder="you@example.com" />
+      <label class="label">Password</label>
+      <input id="password-input" type="password" placeholder="Password" />
+      <button id="login-btn" class="primary-btn" type="button">Sign in</button>
+    </main>
+
+    <main id="app-view" class="section hidden">
+      <div id="site-bar" class="site-bar">Detecting tab...</div>
+
+      <div id="duplicate-card" class="dup-card hidden">
+        <div id="duplicate-heading" class="staged-title"></div>
+        <div id="duplicate-meta" class="muted"></div>
+        <div class="dup-actions">
+          <button id="dup-update-btn" class="primary-btn" type="button">Update existing</button>
+          <button id="dup-create-btn" class="secondary-btn" type="button">Create new</button>
+          <button id="dup-skip-btn" class="secondary-btn" type="button">Skip</button>
+        </div>
+      </div>
+
+      <div id="staged-card" class="staged hidden">
+        <div class="label">Staged</div>
+        <div id="staged-title" class="staged-title"></div>
+        <button id="autofill-staged-btn" class="primary-btn" type="button">Autofill staged</button>
+      </div>
+
+      <label class="label">Project</label>
+      <select id="project-select"></select>
+
+      <label class="label">Platform</label>
+      <select id="platform-select"></select>
+
+      <div class="btn-row">
+        <button id="autofill-btn" class="primary-btn" type="button">Autofill</button>
+        <button id="open-btn" class="secondary-btn" type="button">Open page</button>
+      </div>
+
+      <button id="import-platform-btn" class="secondary-btn" type="button">
+        Import existing projects from platform
+      </button>
+
+      <button id="mark-updated-btn" class="success-btn" type="button">Mark as updated</button>
+    </main>
+
+    <div id="status-msg" class="status hidden" role="status"></div>
+
+    <footer class="footer">Always review and click Submit manually.</footer>
+    <script src="popup.js"></script>
+  </body>
+</html>

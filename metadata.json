@@ -1,0 +1,6 @@
+{
+  "name": "ProjectSync",
+  "description": "Central developer project dashboard to generate tailored copy and autofill job platforms safely via a Chrome Extension.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
